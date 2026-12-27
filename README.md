@@ -15,3 +15,14 @@ Las respuestas se guardan solo en el navegador.
 ## Límites
 
 La traducción al español y la puntuación combinada no se han validado científicamente. Los datos de O*NET describen el mercado de Estados Unidos. Los estudios corresponden a España, y los ingresos, horarios y estabilidad son estimaciones propias. Orienta, pero no sustituye a un profesional de la orientación.
+
+## Inserción laboral
+
+`insercion.js` se genera con datos oficiales consultados en diciembre de 2026:
+
+- **INE, EILU 2019** (graduados universitarios de 2013-14): empleo, área del puesto y ocupación del primer empleo.
+- **INE, ETEFIL 2019** (titulados de FP de 2013-14): empleo, nivel adecuado al puesto y ocupación del primer empleo.
+- **QEDU, Ministerio de Ciencia, Innovación y Universidades**: afiliación y grupo de cotización por titulación y centro.
+- **Ministerio de Educación, FP y Deportes**: afiliación media de titulados de FP, promociones 2011-12 a 2023-24.
+
+«Trabaja de lo suyo» es la tasa de empleo multiplicada por la parte de ocupados en su área o una relacionada (universidad) o en un puesto de su nivel o superior (FP). No hay dato oficial de FP por provincia ni de área del puesto por provincia.
