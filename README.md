@@ -25,4 +25,6 @@ La traducción al español y la puntuación combinada no se han validado cientí
 - **QEDU, Ministerio de Ciencia, Innovación y Universidades**: afiliación y grupo de cotización por titulación y centro.
 - **Ministerio de Educación, FP y Deportes**: afiliación media de titulados de FP, promociones 2011-12 a 2023-24.
 
-«Trabaja de lo suyo» es la tasa de empleo multiplicada por la parte de ocupados en su área o una relacionada (universidad) o en un puesto de su nivel o superior (FP). No hay dato oficial de FP por provincia ni de área del puesto por provincia.
+En universidad, «trabaja de lo suyo» es la tasa de empleo multiplicada por la parte de ocupados en su área o una relacionada. En FP es un cálculo propio con los microdatos de la ETEFIL 2019: titulados cuya ocupación (CNO-11, dos dígitos) está en la lista de ocupaciones propias de su ciclo, visible en cada ficha. Los márgenes de error son aproximados (95 %). La ocupación del primer empleo de quienes no empezaron en lo suyo también sale de los microdatos, con un mínimo de 20 encuestados.
+
+No hay dato oficial de FP por provincia ni de área del puesto por provincia. El INE no es responsable de los cálculos propios.
